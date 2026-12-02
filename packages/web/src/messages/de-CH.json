@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "PDF zu CSV - Rechnungen sofort konvertieren",
+    "description": "Konvertieren Sie PDF-Rechnungen und Auszüge sofort zu CSV. Perfekt für Finanz-Tracking und Berichte."
+  },
+  "nav": {
+    "home": "Startseite",
+    "converter": "Konverter",
+    "pricing": "Preise"
+  },
+  "hero": {
+    "title": "PDF zu CSV Konverter",
+    "subtitle": "Konvertieren Sie Ihre Rechnungen und Auszüge in Sekunden zu CSV",
+    "cta": "Jetzt Starten"
+  },
+  "features": {
+    "fast": "Blitzschnell",
+    "fastDesc": "Konvertiert PDFs in Sekunden zu CSV",
+    "accurate": "Hochgenau",
+    "accurateDesc": "Bewahrt alle Datenformatierung und Struktur",
+    "easy": "Einfach zu Verwenden",
+    "easyDesc": "Keine technischen Kenntnisse erforderlich"
+  },
+  "pricing": {
+    "monthly": "CHF 1,00/Monat",
+    "lifetime": "Jetzt Starten"
+  },
+  "cta": {
+    "whatsapp": "Kontakt über WhatsApp",
+    "email": "Mit E-Mail Anmelden"
+  },
+  "footer": {
+    "about": "Über uns",
+    "privacy": "Datenschutz",
+    "terms": "Allgemeine Geschaeftsbedingungen"
+  }
+}

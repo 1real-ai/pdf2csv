@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "PDF para CSV - Converta Faturas em Segundos",
+    "description": "Converta PDFs de faturas e extratos em CSV instantaneamente. Perfeito para rastreamento e relatórios financeiros."
+  },
+  "nav": {
+    "home": "Início",
+    "converter": "Conversor",
+    "pricing": "Preços"
+  },
+  "hero": {
+    "title": "Conversor PDF para CSV",
+    "subtitle": "Converta suas faturas e extratos em CSV em segundos",
+    "cta": "Começar Agora"
+  },
+  "features": {
+    "fast": "Super Rápido",
+    "fastDesc": "Converte PDFs em CSV em segundos",
+    "accurate": "Altamente Preciso",
+    "accurateDesc": "Preserva toda formatação e estrutura dos dados",
+    "easy": "Fácil de Usar",
+    "easyDesc": "Sem necessidade de conhecimento técnico"
+  },
+  "pricing": {
+    "monthly": "R$ 1,00/mês",
+    "lifetime": "Começar"
+  },
+  "cta": {
+    "whatsapp": "Contato via WhatsApp",
+    "email": "Cadastro com E-mail"
+  },
+  "footer": {
+    "about": "Sobre",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Serviço"
+  }
+}

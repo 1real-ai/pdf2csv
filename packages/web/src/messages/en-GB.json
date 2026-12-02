@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "PDF to CSV - Convert Credit Card Statements Instantly",
+    "description": "Convert PDF invoices and statements to CSV in seconds. Perfect for finance tracking and reporting."
+  },
+  "nav": {
+    "home": "Home",
+    "converter": "Converter",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "title": "PDF to CSV Converter",
+    "subtitle": "Convert your credit card statements and invoices to CSV in seconds",
+    "cta": "Start Converting"
+  },
+  "features": {
+    "fast": "Lightning Fast",
+    "fastDesc": "Convert PDFs to CSV in seconds",
+    "accurate": "Highly Accurate",
+    "accurateDesc": "Preserves all data formatting and structure",
+    "easy": "Easy to Use",
+    "easyDesc": "No technical knowledge required"
+  },
+  "pricing": {
+    "monthly": "£0.99/month",
+    "lifetime": "Get Started"
+  },
+  "cta": {
+    "whatsapp": "Contact via WhatsApp",
+    "email": "Sign Up with Email"
+  },
+  "footer": {
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

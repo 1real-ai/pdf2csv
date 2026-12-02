@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "PDF a CSV - Convierte Facturas al Instante",
+    "description": "Convierte PDFs de facturas y extractos a CSV instantáneamente. Perfecto para seguimiento y reportes financieros."
+  },
+  "nav": {
+    "home": "Inicio",
+    "converter": "Convertidor",
+    "pricing": "Precios"
+  },
+  "hero": {
+    "title": "Convertidor PDF a CSV",
+    "subtitle": "Convierte tus facturas y extractos a CSV en segundos",
+    "cta": "Comenzar Ahora"
+  },
+  "features": {
+    "fast": "Súper Rápido",
+    "fastDesc": "Convierte PDFs a CSV en segundos",
+    "accurate": "Altamente Preciso",
+    "accurateDesc": "Preserva toda la formatación y estructura de datos",
+    "easy": "Fácil de Usar",
+    "easyDesc": "Sin necesidad de conocimiento técnico"
+  },
+  "pricing": {
+    "monthly": "€0,99/mes",
+    "lifetime": "Comenzar"
+  },
+  "cta": {
+    "whatsapp": "Contacto vía WhatsApp",
+    "email": "Registro con Email"
+  },
+  "footer": {
+    "about": "Acerca de",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  }
+}
