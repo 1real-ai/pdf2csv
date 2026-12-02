@@ -1,49 +1,70 @@
-# PDF2CSV - Convert PDF Statements to CSV
+# PDF2CSV — Convert Credit Card Statements to CSV
 
-**MVP Landing & Converter** — Multilingual (EN/PT-BR/ES/DE-CH), Stripe checkout (£0.99/R$1/€0.99/CHF1), WhatsApp contact.
+**Always Multilingual & Multi-Price Ready** — 4 languages (EN-GB, PT-BR, ES, DE-CH) × 5 currencies (GBP, BRL, EUR, CHF, USD).
+
+## Product
+
+- **What:** PDF → CSV converter for invoices & statements
+- **When:** 2026-12-02 (MVP launched)
+- **Price:** £0.99/month (or local currency equivalent)
+- **Domain:** `pdf2csv.1real.ai`
+- **Status:** Landing + Converter ✅ | Stripe/Email signup 🚧
 
 ## Stack
 
 - **Frontend:** Next.js 15 + React 19 + Tailwind CSS
-- **i18n:** next-intl v4 (4 languages, hreflang + x-default)
-- **API:** Next.js Route Handlers + PDF parsing (placeholder)
-- **Payments:** Stripe checkout session (via stripe-backend)
-- **Hosting:** Vercel (or subdominio 1real.ai)
+- **i18n:** next-intl v4 (pathnames + hreflang + x-default)
+- **API:** Next.js Route Handlers
+- **PDF Parsing:** pdfjs-dist (todo)
+- **Payments:** Stripe (recurring subscriptions)
+- **Hosting:** Vercel (auto-deploy on main)
+- **DNS:** Hostinger (1real.ai nameservers)
 
-## Features
-
-- ✅ Landing page (hero + features + pricing)
-- ✅ Converter page (upload PDF → CSV)
-- ✅ Multilingual (EN, PT-BR, ES, DE-CH)
-- ✅ WhatsApp CTA link
-- ✅ SEO-ready (hreflang, canonical)
-- 🚧 Stripe integration
-- 🚧 PDF → CSV conversion logic
-
-## Setup
+## Quick Start
 
 ```bash
 npm install
-npm run dev
+npm run dev  # → http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Browser routes auto-redirect to language:
+- `/` → English (en-GB)
+- `/br/` → Portuguese (pt-BR)
+- `/es/` → Spanish
+- `/de-ch/` → German (Swiss)
 
-## Domain
+## Multilingual Structure
 
-- Current: Deploy to `pdf2csv.1real.ai` (Vercel + Hostinger DNS)
-- Future: Can move to `falecomsuafatura.com` (need to register)
+```
+packages/web/src/
+├── messages/
+│   ├── en-GB.json  (default)
+│   ├── pt-BR.json
+│   ├── es.json
+│   └── de-CH.json
+├── middleware.ts   (auto-route per locale)
+└── app/[locale]/   (pages mirror hreflang)
+```
 
-## Stripe Integration
+All text, pricing, and UI adapt per locale.
 
-1. Add `STRIPE_PUBLIC_KEY` and `STRIPE_SECRET_KEY` to `.env.local`
-2. Replace WhatsApp link with Stripe checkout session
-3. Implement webhook to track subscriptions
+## Setup Checklist
 
-## Next Steps
+See [`SETUP.md`](./SETUP.md) for full deployment guide:
 
-1. Deploy to Vercel
-2. Set up DNS (`pdf2csv.1real.ai`)
-3. Configure Stripe checkout session
-4. Implement real PDF→CSV conversion (use pdfjs-dist)
-5. Add email/WhatsApp signup form
+1. ✅ Local dev (npm run dev)
+2. 🚧 Stripe integration (products + webhooks)
+3. 🚧 PDF parsing (pdfjs-dist)
+4. 🚧 Email/WhatsApp signup form
+5. 🚧 Deploy to Vercel
+6. 🚧 DNS CNAME + SSL
+
+## Repo
+
+- **GitHub:** [`1real-ai/pdf2csv`](https://github.com/1real-ai/pdf2csv)
+- **Main branch:** continuous deployment
+- **Vault note:** [`02 Projetos/PDF2CSV 1real.md`](https://github.com/1real-dev/jarvis)
+
+---
+
+**Always Multilingual & Multi-Price Ready** — Definition of Done: No product ships without 4 languages + 5 currencies. See [`02 Projetos/1real-missao-multilingual-multiprice.md`](https://github.com/1real-dev/jarvis).
